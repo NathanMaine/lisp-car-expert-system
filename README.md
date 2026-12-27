@@ -2,6 +2,25 @@
 
 A sophisticated **backward chaining expert system** implemented in Common Lisp, featuring **MYCIN-style certainty factors** and **goal-driven reasoning** for automotive troubleshooting.
 
+<!-- current-status:start -->
+## Current status (2026-12-27)
+
+**Changed in this update**
+
+- Scripts now find their files from any folder.
+- The system now compiles through `car-expert-system.asd`. An unused second copy of the menu was removed; the menu shown is the same.
+- Corrected the clone address and folder names in this README, and updated `.gitignore`.
+
+**Checked**
+
+- SBCL 2.5.9 on macOS: the smoke script completes, 12 of 12 certainty factor tests pass, and 4 of 4 scenario tests pass.
+
+**Not checked**
+
+- A full interactive consultation.
+- `asdf:test-system` is not wired to any tests in this repository. Use the scripts above.
+<!-- current-status:end -->
+
 ## 🧠 What Makes This Special
 
 This project demonstrates advanced AI techniques using a **backward chaining inference engine** - a significant upgrade from traditional forward chaining approaches. Unlike systems that blindly apply all rules, our engine **works backwards from goals**, asking only relevant questions to prove or disprove specific diagnoses.
