@@ -3,7 +3,9 @@
 A sophisticated **backward chaining expert system** implemented in Common Lisp, featuring **MYCIN-style certainty factors** and **goal-driven reasoning** for automotive troubleshooting.
 
 <!-- current-status:start -->
-## Current status (2026-12-27)
+## Current status
+
+Last update applied: 2026-12-27.
 
 **Changed in this update**
 
