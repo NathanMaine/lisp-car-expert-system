@@ -4,8 +4,8 @@
 ;; Measures inference speed, rule processing efficiency, and memory usage
 ;; =============================================================================
 
-(load (merge-pathnames "expert-system.lisp" (or *load-truename* *default-pathname-defaults*)))
-(load (merge-pathnames "car-rules.lisp" (or *load-truename* *default-pathname-defaults*)))
+(load (merge-pathnames "expert-system.lisp" #.(or *compile-file-truename* *load-truename* *default-pathname-defaults*)))
+(load (merge-pathnames "car-rules.lisp" #.(or *compile-file-truename* *load-truename* *default-pathname-defaults*)))
 (in-package :expert-system)
 
 ;; Benchmark utilities
@@ -58,11 +58,11 @@
 
   ;; Benchmark expert system loading
   (time-operation "Load expert-system.lisp"
-    (load (merge-pathnames "expert-system.lisp" (or *load-truename* *default-pathname-defaults*)) :verbose nil))
+    (load (merge-pathnames "expert-system.lisp" #.(or *compile-file-truename* *load-truename* *default-pathname-defaults*)) :verbose nil))
 
   ;; Benchmark rules loading
   (time-operation "Load car-rules.lisp"
-    (load (merge-pathnames "car-rules.lisp" (or *load-truename* *default-pathname-defaults*)) :verbose nil))
+    (load (merge-pathnames "car-rules.lisp" #.(or *compile-file-truename* *load-truename* *default-pathname-defaults*)) :verbose nil))
 
   (format t "System loaded: ~A rules, ~A facts capacity~%"
           (length *rules*) (hash-table-size *facts*)))

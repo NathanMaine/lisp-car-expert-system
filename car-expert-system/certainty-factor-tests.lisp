@@ -3,7 +3,7 @@
 ;; Comprehensive unit tests for MYCIN-style certainty factor calculations
 ;; =============================================================================
 
-(load (merge-pathnames "expert-system.lisp" (or *load-truename* *default-pathname-defaults*)))
+(load (merge-pathnames "expert-system.lisp" #.(or *compile-file-truename* *load-truename* *default-pathname-defaults*)))
 (in-package :expert-system)
 
 ;; Test framework

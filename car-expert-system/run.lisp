@@ -2,8 +2,8 @@
 ;;;; Interactive consultation system with uncertainty handling
 
 ;; Load the car expert system
-(load (merge-pathnames "expert-system.lisp" (or *load-truename* *default-pathname-defaults*)))
-(load (merge-pathnames "car-rules.lisp" (or *load-truename* *default-pathname-defaults*)))
+(load (merge-pathnames "expert-system.lisp" #.(or *compile-file-truename* *load-truename* *default-pathname-defaults*)))
+(load (merge-pathnames "car-rules.lisp" #.(or *compile-file-truename* *load-truename* *default-pathname-defaults*)))
 (in-package :expert-system)
 
 ;; =============================================================================
@@ -362,28 +362,6 @@
         (format t "RESULT: Dead battery is UNLIKELY~%"))))
 
 ;; (Removed duplicate demo functions and duplicate run-demo-scenarios at end)
-
-(defun consultation-menu ()
-  "Display consultation menu and handle user choices"
-  (format t "~%=== CAR DIAGNOSTIC CONSULTATION ===~%")
-  (format t "1. Full diagnostic consultation~%")
-  (format t "2. Quick symptom check~%")
-  (format t "3. Run demonstration scenarios~%")
-  (format t "4. Toggle interactive questions (~A)~%" (if *interactive-questions* "ON" "OFF"))
-  (format t "5. System info~%")
-  (format t "6. Exit~%")
-  (format t "~%Choose an option (1-6): ")
-  (let ((choice (read)))
-    (case choice
-      (1 (run-comprehensive-diagnosis))
-      (2 (quick-demo))
-      (3 (run-demo-scenarios))
-      (4 (toggle-questions))
-      (5 (show-system-info))
-      (6 (format t "Goodbye!~%"))
-      (otherwise 
-       (format t "Invalid choice. Please select 1-6.~%")
-       (consultation-menu)))))
 
 ;; =============================================================================
 ;; MAIN ENTRY POINTS

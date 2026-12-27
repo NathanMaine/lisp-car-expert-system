@@ -4,8 +4,8 @@
 ;; Updated for goal-driven reasoning with certainty factors
 ;; =============================================================================
 
-(load (merge-pathnames "expert-system.lisp" (or *load-truename* *default-pathname-defaults*)))
-(load (merge-pathnames "car-rules.lisp" (or *load-truename* *default-pathname-defaults*)))
+(load (merge-pathnames "expert-system.lisp" #.(or *compile-file-truename* *load-truename* *default-pathname-defaults*)))
+(load (merge-pathnames "car-rules.lisp" #.(or *compile-file-truename* *load-truename* *default-pathname-defaults*)))
 (in-package :expert-system)
 
 (defun demo-menu ()
