@@ -1,5 +1,5 @@
 ;;;; Quick test of updated demo files
-(load "simple-demo.lisp")
+(load (merge-pathnames "simple-demo.lisp" (or *load-truename* *default-pathname-defaults*)))
 
 ;; Test the quick battery test
 (quick-battery-test)

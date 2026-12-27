@@ -2,8 +2,8 @@
 ;;;; Updated for backward chaining with certainty factors
 
 ;; Load the backward chaining system
-(load "expert-system.lisp")
-(load "car-rules.lisp")
+(load (merge-pathnames "expert-system.lisp" (or *load-truename* *default-pathname-defaults*)))
+(load (merge-pathnames "car-rules.lisp" (or *load-truename* *default-pathname-defaults*)))
 (in-package :expert-system)
 
 ;; Test basic functionality

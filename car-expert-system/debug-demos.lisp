@@ -1,5 +1,5 @@
 ;;;; Debug test for demo functions
-(load "car-rules.lisp")
+(load (merge-pathnames "car-rules.lisp" (or *load-truename* *default-pathname-defaults*)))
 (in-package :expert-system)
 
 ;; Test direct calls

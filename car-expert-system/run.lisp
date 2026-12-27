@@ -2,8 +2,8 @@
 ;;;; Interactive consultation system with uncertainty handling
 
 ;; Load the car expert system
-(load "expert-system.lisp")
-(load "car-rules.lisp")
+(load (merge-pathnames "expert-system.lisp" (or *load-truename* *default-pathname-defaults*)))
+(load (merge-pathnames "car-rules.lisp" (or *load-truename* *default-pathname-defaults*)))
 (in-package :expert-system)
 
 ;; =============================================================================

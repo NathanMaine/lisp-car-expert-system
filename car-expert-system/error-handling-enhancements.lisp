@@ -6,7 +6,7 @@
 ;; Prefer the built-in validation in expert-system.lisp. Load with caution.
 ;; =============================================================================
 
-(load "expert-system.lisp")
+(load (merge-pathnames "expert-system.lisp" (or *load-truename* *default-pathname-defaults*)))
 (in-package :expert-system)
 
 ;; =============================================================================
