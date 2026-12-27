@@ -194,8 +194,8 @@ Our expert system can diagnose **10 major car problems** with confidence levels:
 ### **Option 1: Direct Run (Recommended)**
 ```bash
 # Clone the repository
-git clone https://github.com/dentity007/LISP-Backward-Chaining-Core-Engine.git
-cd LISP-Backward-Chaining-Core-Engine
+git clone https://github.com/NathanMaine/lisp-car-expert-system.git
+cd lisp-car-expert-system
 
 # Start SBCL and load the system
 sbcl
@@ -332,8 +332,8 @@ Install these extensions for enhanced Lisp development:
 
 ```bash
 # Clone the repository
-git clone https://github.com/dentity007/LISP-Backward-Chaining-Core-Engine.git
-cd LISP-Backward-Chaining-Core-Engine
+git clone https://github.com/NathanMaine/lisp-car-expert-system.git
+cd lisp-car-expert-system
 
 # Test the installation
 sbcl --eval "(format t \"SBCL is working!~%\")" --quit
@@ -582,8 +582,8 @@ MIT License - see LICENSE file for details.
 
 ```lisp
 ;; Start your backward chaining journey:
-git clone https://github.com/dentity007/LISP-Backward-Chaining-Core-Engine.git
-cd LISP-Backward-Chaining-Core-Engine
+git clone https://github.com/NathanMaine/lisp-car-expert-system.git
+cd lisp-car-expert-system
 sbcl
 * (load "car-expert-system/run.lisp")
 * (main)
