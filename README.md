@@ -87,7 +87,7 @@ System proves: "Dead battery" with 85% confidence
 ## 📁 Project Structure
 
 ```
-LISP-Backward-Chaining-Core-Engine/
+lisp-car-expert-system/
 ├── README.md                    # This comprehensive guide  
 ├── .vscode/
 │   ├── settings.json           # VS Code configuration
@@ -499,7 +499,7 @@ Hello, Developer!
 
 ```bash
 # Clone/download this project
-cd "LISP Auto Project"
+cd lisp-car-expert-system
 
 # Start Lisp
 sbcl
